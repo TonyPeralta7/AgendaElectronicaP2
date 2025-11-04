@@ -1,0 +1,11 @@
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\bin\Debug\AgendaProgramacion2.exe.config
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\bin\Debug\AgendaProgramacion2.exe
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\bin\Debug\AgendaProgramacion2.pdb
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.csproj.AssemblyReference.cache
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.Form1.resources
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.Properties.Resources.resources
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.csproj.GenerateResource.cache
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.csproj.CoreCompileInputs.cache
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.exe
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.pdb
+C:\Users\Tony Peralta\Desktop\Agenda P2\.vs\AgendaProgramacion2\obj\Debug\AgendaProgramacion2.exe.config
